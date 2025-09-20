@@ -1,0 +1,10 @@
+name: project
+title:
+username: tagahasi
+account: tagahasi
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 15512352
+bundleId: 10930404
+url: https://tagahasi.shinyapps.io/project/
+version: 1
